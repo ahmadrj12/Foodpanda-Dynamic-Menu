@@ -1,0 +1,37 @@
+body{
+font-family:Arial;
+background:#f5f5f5;
+}
+
+.container{
+text-align:center;
+padding:20px;
+}
+
+.menu{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:20px;
+width:200px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+
+.spicy{
+background:#ffe5e5;
+}
+
+button{
+padding:10px 20px;
+background:#ff5722;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
